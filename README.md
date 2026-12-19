@@ -6,6 +6,10 @@
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 
+**[▶ Probar la demo](https://whaixiao.github.io/password-api/)**
+
+> La demo usa el plan gratuito de Render: si lleva un rato sin visitas, la primera petición tarda ~50 s en despertar el servidor.
+
 Aplicación cliente-servidor para generar contraseñas criptográficamente seguras. La lógica de seguridad vive en una **API REST con Java y Spring Boot**. La interfaz es una SPA en **React + Tailwind CSS v4**.
 
 <p align="center"><img src="docs/screenshots/password-api.png" alt="Generador con una contraseña de 24 caracteres y medidor de fortaleza" width="480"></p>
