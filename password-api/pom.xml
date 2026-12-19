@@ -11,8 +11,8 @@
 	<groupId>com.contrasenas</groupId>
 	<artifactId>password-api</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
+	<name>password-api</name>
+	<description>API REST para generar contraseñas criptográficamente seguras</description>
 	<url/>
 	<licenses>
 		<license/>
