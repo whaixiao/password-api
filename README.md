@@ -8,6 +8,8 @@
 
 Aplicación cliente-servidor para generar contraseñas criptográficamente seguras. La lógica de seguridad vive en una **API REST con Java y Spring Boot**. La interfaz es una SPA en **React + Tailwind CSS v4**.
 
+<p align="center"><img src="docs/screenshots/password-api.png" alt="Generador con una contraseña de 24 caracteres y medidor de fortaleza" width="480"></p>
+
 ## ✨ Características
 
 - **Aleatoriedad criptográfica**: una única instancia de `java.security.SecureRandom`, segura entre hilos.
