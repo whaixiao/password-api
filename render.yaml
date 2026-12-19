@@ -1,0 +1,16 @@
+# Blueprint de Render: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: password-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./password-api/Dockerfile
+    dockerContext: ./password-api
+    healthCheckPath: /api/passwords/generate
+    envVars:
+      # Origen del frontend publicado en GitHub Pages (solo el dominio, sin ruta)
+      - key: CORS_ALLOWED_ORIGINS
+        value: https://whaixiao.github.io
+      # El plan gratuito tiene 512 MB: limita la memoria de la JVM
+      - key: JAVA_TOOL_OPTIONS
+        value: -XX:MaxRAMPercentage=65 -XX:+UseSerialGC

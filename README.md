@@ -63,6 +63,12 @@ pnpm dev
 
 Variables de entorno del backend: `PORT` (por defecto 8080) y `CORS_ALLOWED_ORIGINS` (por defecto `http://localhost:5173`, separados por comas).
 
+## ☁️ Despliegue
+
+- **Backend**: [Render](https://render.com) (plan gratuito) con el `Dockerfile` y el blueprint [`render.yaml`](render.yaml). Crea un *Blueprint* apuntando a este repo; solo hay que aceptar. En el plan gratuito el servicio se duerme tras 15 min sin tráfico y la primera petición tarda unos 50 s en despertarlo.
+- **Frontend**: GitHub Pages, desplegado por [`pages.yml`](.github/workflows/pages.yml) en cada push a `main`. Necesita la variable de repositorio `VITE_API_URL` (*Settings → Secrets and variables → Actions → Variables*) con la URL pública del backend. Mientras no exista, el despliegue se omite.
+- **CORS**: el backend solo acepta peticiones del dominio configurado en `CORS_ALLOWED_ORIGINS` (en `render.yaml` ya apunta a `https://whaixiao.github.io`).
+
 ## 🧪 Tests
 
 ```bash
